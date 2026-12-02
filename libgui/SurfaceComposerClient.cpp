@@ -25,6 +25,13 @@ namespace SurfaceComposerClient {
 std::string kEmpty;
 
 sp<IBinder> createVirtualDisplay(const std::string& displayName, bool isSecure,
+                                 bool optimizeForPower, const std::string& uniqueId, uid_t ownerUid,
+                                 float requestedRefreshRate) {
+    return createVirtualDisplay(displayName, isSecure, optimizeForPower, uniqueId, ownerUid, true,
+                                requestedRefreshRate);
+}
+
+sp<IBinder> createVirtualDisplay(const std::string& displayName, bool isSecure,
                                  bool optimizeForPower, const std::string& uniqueId,
                                  float requestedRefreshRate) {
     return createVirtualDisplay(displayName, isSecure, optimizeForPower, uniqueId,
