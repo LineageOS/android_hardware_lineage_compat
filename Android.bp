@@ -674,11 +674,11 @@ cc_library_shared {
 
 cc_library_shared {
     name: "libwfdservice_shim",
+    defaults: ["system_android_media_audio_common_types_cpp_shared"],
     shared_libs: [
-        "android.media.audio.common.types-V5-cpp",
         "audioclient-types-aidl-cpp",
         "libaudioclient",
-        "libaudiofoundation",
+        "libaudiofoundation_system",
         "libutils",
     ],
     srcs: ["libwfdservice/libwfdservice_shim.cpp"],
