@@ -28,13 +28,13 @@ sp<IBinder> createVirtualDisplay(const std::string& displayName, bool isSecure,
                                  bool optimizeForPower, const std::string& uniqueId,
                                  float requestedRefreshRate) {
     return createVirtualDisplay(displayName, isSecure, optimizeForPower, uniqueId,
-                                static_cast<uid_t>(-1), requestedRefreshRate);
+                                static_cast<uid_t>(-1), true, requestedRefreshRate);
 }
 
 sp<IBinder> createVirtualDisplay(const std::string& displayName, bool isSecure,
                                  const std::string& uniqueId, float requestedRefreshRate) {
     return createVirtualDisplay(displayName, isSecure, true, uniqueId, static_cast<uid_t>(-1),
-                                requestedRefreshRate);
+                                true, requestedRefreshRate);
 }
 
 sp<IBinder> createDisplay(const android::String8& displayName, bool isSecure,
