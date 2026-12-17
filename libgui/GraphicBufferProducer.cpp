@@ -5,16 +5,22 @@
  */
 
 #include <gui/IGraphicBufferProducer.h>
+#include <gui/Surface.h>
 #include <stdint.h>
+
+#include <new>
 
 using android::IBinder;
 using android::IGraphicBufferProducer;
 using android::sp;
+using android::Surface;
 
 extern "C" void*
 _ZN7android7SurfaceC1ERKNS_2spINS_22IGraphicBufferProducerEEEbRKNS1_INS_7IBinderEEE(
         void* thisptr, const sp<IGraphicBufferProducer>& bufferProducer, bool controlledByApp,
-        const sp<IBinder>& surfaceControlHandle);
+        const sp<IBinder>& surfaceControlHandle) {
+    return new (thisptr) Surface(bufferProducer, controlledByApp, surfaceControlHandle);
+}
 
 extern "C" void* _ZN7android7SurfaceC1ERKNS_2spINS_22IGraphicBufferProducerEEEb(
         void* thisptr, const sp<IGraphicBufferProducer>& bufferProducer, bool controlledByApp) {
