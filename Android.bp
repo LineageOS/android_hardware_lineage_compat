@@ -727,6 +727,13 @@ cc_library_shared {
 }
 
 cc_library_shared {
+    name: "libsensorndkbridge_shim",
+    srcs: ["libsensorndkbridge/ASensorManager.cpp"],
+    shared_libs: ["libsensorndkbridge"],
+    vendor: true,
+}
+
+cc_library_shared {
     name: "libtinyxml2_shim",
     srcs: ["libtinyxml2/XMLDocument.cpp"],
     shared_libs: ["libtinyxml2"],
