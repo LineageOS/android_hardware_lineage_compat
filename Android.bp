@@ -608,6 +608,17 @@ cc_prebuilt_library_shared {
     compile_multilib: "both",
 }
 
+cc_library_shared {
+    name: "libunwindstack_shim",
+    srcs: [
+        "libunwindstack/Elf.cpp",
+    ],
+    shared_libs: [
+        "libunwindstack",
+    ],
+    vendor: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libutils-v32",
     vendor: true,
