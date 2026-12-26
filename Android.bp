@@ -527,6 +527,12 @@ cc_library_shared {
     vendor_available: true,
 }
 
+cc_library_shared {
+    name: "libmot_chi_rect_compat",
+    srcs: ["libui/MotRectCompat.S"],
+    vendor: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libui-v32",
     vendor: true,
