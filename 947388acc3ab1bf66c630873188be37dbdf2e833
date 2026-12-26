@@ -51,6 +51,24 @@
       "parentUuid": "20bb1248_06441c76",
       "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc38c939_623747a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-26T21:31:37Z",
+      "side": 1,
+      "message": "libmot_chi_* is def a moto-only target",
+      "parentUuid": "6b9bccee_0c437175",
+      "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
