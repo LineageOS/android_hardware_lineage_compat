@@ -533,6 +533,18 @@ cc_library_shared {
     vendor: true,
 }
 
+cc_library_shared {
+    name: "libsurface_compat",
+    srcs: ["libsurface/SurfaceCompat.cpp"],
+    shared_libs: [
+        "libgui",
+        "libutils",
+    ],
+    cpp_std: "c++20",
+    compile_multilib: "64",
+    system_ext_specific: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libui-v32",
     vendor: true,
