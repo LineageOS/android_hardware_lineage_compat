@@ -33,6 +33,24 @@
       "message": "No OEM specific shims here.",
       "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b9bccee_0c437175",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 22176
+      },
+      "writtenOn": "2026-12-26T18:54:29Z",
+      "side": 1,
+      "message": "The patch works, but I\u0027m not sure if it\u0027s Motorola-specific.",
+      "parentUuid": "20bb1248_06441c76",
+      "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
