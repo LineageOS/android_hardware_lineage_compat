@@ -69,6 +69,24 @@
       "parentUuid": "6b9bccee_0c437175",
       "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7cb073d0_c0e0f340",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 22176
+      },
+      "writtenOn": "2026-12-26T22:09:11Z",
+      "side": 1,
+      "message": "Okay, I\u0027ll move this patch to `hardware/motorola`, although I\u0027m not exactly sure which part of `hardware/motorola` it should go into, or to the device tree if it\u0027s specific to the rtwo.",
+      "parentUuid": "cc38c939_623747a4",
+      "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
