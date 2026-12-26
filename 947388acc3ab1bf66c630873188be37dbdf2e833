@@ -16,6 +16,23 @@
       "message": "If this is only used by Motorola devices, it would make more sense to place it in hardware/motorola",
       "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "151a3918_96c5ef4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-26T18:45:35Z",
+      "side": 1,
+      "message": "No OEM specific shims here.",
+      "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
