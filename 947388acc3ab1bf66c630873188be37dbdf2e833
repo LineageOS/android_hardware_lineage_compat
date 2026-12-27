@@ -87,6 +87,24 @@
       "parentUuid": "cc38c939_623747a4",
       "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "785b3d05_301e9e0e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-27T01:23:00Z",
+      "side": 1,
+      "message": "hardware/motorola/libshims should work. I doubt its only rtwo specific",
+      "parentUuid": "7cb073d0_c0e0f340",
+      "revId": "947388acc3ab1bf66c630873188be37dbdf2e833",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
