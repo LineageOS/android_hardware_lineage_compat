@@ -83,6 +83,7 @@ cc_library_shared {
         "libbluetooth_audio_session_aidl/AudioConfigurationV3.cpp",
         "libbluetooth_audio_session_aidl/AudioConfigurationV4.cpp",
         "libbluetooth_audio_session_aidl/BluetoothAudioSession.cpp",
+        "libbluetooth_audio_session_aidl/SourceMetadata.cpp",
     ],
     vendor: true,
     defaults: ["latest_android_hardware_bluetooth_audio_ndk_shared"],
