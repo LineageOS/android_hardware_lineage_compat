@@ -384,6 +384,22 @@ cc_library_shared {
     vendor: true,
 }
 
+cc_library_shared {
+    name: "libhealth_shim",
+    srcs: ["libhealth/IHealth.cpp"],
+    shared_libs: [
+        "android.hardware.health@1.0",
+        "android.hardware.health@2.0",
+        "android.hardware.health@2.1",
+        "android.hardware.health-V1-ndk",
+        "libbinder_ndk",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+    ],
+    vendor: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libhidlbase-v32",
     system_ext_specific: true,
